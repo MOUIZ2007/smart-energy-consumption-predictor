@@ -1,0 +1,7 @@
+energy_env312/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
